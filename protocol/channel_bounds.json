@@ -1,0 +1,45 @@
+{
+  "source": "Manuscript Table A.1 and prediction clipping in Appendix B",
+  "inclusive_bounds": true,
+  "BIDMC": {
+    "heart_rate": [
+      20,
+      250
+    ],
+    "pulse_rate": [
+      20,
+      250
+    ],
+    "respiratory_rate": [
+      2,
+      80
+    ],
+    "oxygen_saturation": [
+      50,
+      100
+    ]
+  },
+  "VitalDB": {
+    "heart_rate": [
+      20,
+      250
+    ],
+    "oxygen_saturation": [
+      50,
+      100
+    ],
+    "end_tidal_carbon_dioxide": [
+      5,
+      100
+    ],
+    "mean_arterial_pressure": [
+      20,
+      200
+    ]
+  },
+  "coagulation_prediction": {
+    "lower": 0,
+    "upper": null
+  },
+  "normalization": "Convert bounds to normalized coordinates with training-fold channel mean and scale."
+}

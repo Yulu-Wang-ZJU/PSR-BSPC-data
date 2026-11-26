@@ -1,0 +1,87 @@
+[
+  {
+    "source": "dataset_membership.json",
+    "published": "protocol/dataset_membership.json",
+    "sha256": "d36ae60df8342dbfbad39d8fddd97768ff8b4c3cc6a672a5d1be5c82c2fbf849"
+  },
+  {
+    "source": "main_folds.json",
+    "published": "protocol/main_folds.json",
+    "sha256": "f8ec643f5239a28b0c0eaf5b6d6fa39ab254bace2384d23a6f0c44b307d7c0b1"
+  },
+  {
+    "source": "coagulation_source_indices.json",
+    "published": "protocol/coagulation_source_indices.json",
+    "sha256": "ea0570399f8509470194f942ddb6da0a2e1b74cc3e98a970b6eadaccb38311ce"
+  },
+  {
+    "source": "paired_coagulation_membership.json",
+    "published": "protocol/paired_coagulation_membership.json",
+    "sha256": "860e14189a14cb42f0eff69fd034536de49d1996775abef82fb87f65c62840e0"
+  },
+  {
+    "source": "paired_monitoring_membership.json",
+    "published": "protocol/paired_monitoring_membership.json",
+    "sha256": "df5863837b6195a9cf189e931b1d3d3d1573ffd9d0f3fbb15cf5d071a2f50b9d"
+  },
+  {
+    "source": "preprocessing_protocol.json",
+    "published": "protocol/preprocessing_protocol.json",
+    "sha256": "ac69bdd40ae606d96047ff3a090ea8279487c99c99ce06303957926240c9172d"
+  },
+  {
+    "source": "selected_training_configurations.json",
+    "published": "configs/selected_training_configurations.json",
+    "sha256": "10a37e1f589d274e91a3e405717671910240df41087b5f52bb9df3794803539c"
+  },
+  {
+    "source": "historical_environment.json",
+    "published": "configs/historical_environment.json",
+    "sha256": "1a646e32daae39f68a4ea2095ef7d22e88bc42a2ee0d66133b643aba0440280d"
+  },
+  {
+    "source": "main_record_scores.csv",
+    "published": "results/main_record_scores.csv",
+    "sha256": "905a389fcaf9ffef9f7e3cc7e570532314e04d21b7ba196b8caa8a390453db48"
+  },
+  {
+    "source": "main_fold_scores.csv",
+    "published": "results/main_fold_scores.csv",
+    "sha256": "f0175c7efafd389fb651c51e06234eb1ac201298ec31701c241973d5fa90645f"
+  },
+  {
+    "source": "main_statistics_eight_comparators.json",
+    "published": "results/main_statistics_eight_comparators.json",
+    "sha256": "0aaf3f8afa685364ede674f99945811f5736791c1561f4e7d74a944d10e7c16f"
+  },
+  {
+    "source": "paired_record_scores.csv",
+    "published": "results/paired_record_scores.csv",
+    "sha256": "637f7f3f996dbadb3fe47c21a33318ef8c27d28a8ab7092974e949bc1826d43c"
+  },
+  {
+    "source": "paired_dam_summary.json",
+    "published": "results/paired_dam_summary.json",
+    "sha256": "03254c5c2749ba58c41107c93346d5a1283aebc3b39726bbe9ed4b166336a839"
+  },
+  {
+    "source": "additional_saved_summaries.json",
+    "published": "results/additional_saved_summaries.json",
+    "sha256": "27bf4f0aa2d292c034e2ad9ea02261ae2de6378fd04f7d48c08d61a1077eb25d"
+  },
+  {
+    "source": "perturbation_record_errors.json",
+    "published": "results/perturbation_record_errors.json",
+    "sha256": "22e7fd80196112ec592a7c8c271488342b533a6f77d3fca68b00696afc44ab7d"
+  },
+  {
+    "source": "sensitivity_record_errors.json",
+    "published": "results/sensitivity_record_errors.json",
+    "sha256": "85852bfafcc5ab3c99eff1cb87841cd20457a06300bde6e860242f883dba956e"
+  },
+  {
+    "source": "result_record_sources.json",
+    "published": "metadata/result_record_sources.json",
+    "sha256": "6de265f4da00a08f7b560c91b6d3da65a6b765bf1eb6f9e135c86ad857e221d5"
+  }
+]

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+*.npz
+*.npy
+*.h5
+*.keras
+.DS_Store

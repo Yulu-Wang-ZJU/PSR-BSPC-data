@@ -1,0 +1,53 @@
+{
+  "original_source_map_for_reference": {
+    "main_record_scores.csv": {
+      "source_alias": "main_study/reports/MAIN_RESULTS.json",
+      "sha256": "3785e6d022cb92f164bf2650a620b78fc50d7106e01d0357a586f07430023da6",
+      "methods": [
+        "PSR",
+        "DLinear",
+        "iTransformer",
+        "PatchTST",
+        "TimeMixer",
+        "TimeKAN",
+        "FreTS",
+        "KAN",
+        "TKAN"
+      ],
+      "type": "previously saved out-of-fold record errors, not forecasts"
+    },
+    "main_fold_scores.csv": {
+      "source_alias": "main_study/reports/MAIN_RESULTS.json",
+      "sha256": "3785e6d022cb92f164bf2650a620b78fc50d7106e01d0357a586f07430023da6",
+      "type": "previously saved fold errors"
+    },
+    "paired_record_scores.csv": {
+      "source_alias": "final_paired_result_records/source_snapshot.json",
+      "sha256": "92157a2a61c23e66a7ef159f60efee491538e8be552ecc5f5c9834d0c08a7d02",
+      "type": "final accepted paired record scores; no matching forecast arrays supplied",
+      "input_workbook_sha256": "da725f23c53f995bdd2c6ef38a3edc2d4de4b3287db94a62ae33034ad3ac0132"
+    },
+    "main_statistics_eight_comparators.json": {
+      "source_alias": "main_study/reports/STATISTICS.json",
+      "sha256": "b14209a75f9e208a3e95d5cb8dd91cfb7e7347cf3d7ae0fd7298456127a357c4",
+      "type": "saved raw tests/intervals with current reporting-family adjustment"
+    }
+  },
+  "current_files": {
+    "main_record_scores.csv": {
+      "sha256": "905a389fcaf9ffef9f7e3cc7e570532314e04d21b7ba196b8caa8a390453db48"
+    },
+    "main_fold_scores.csv": {
+      "sha256": "f0175c7efafd389fb651c51e06234eb1ac201298ec31701c241973d5fa90645f"
+    },
+    "paired_record_scores.csv": {
+      "sha256": "637f7f3f996dbadb3fe47c21a33318ef8c27d28a8ab7092974e949bc1826d43c"
+    },
+    "main_statistics_eight_comparators.json": {
+      "sha256": "0aaf3f8afa685364ede674f99945811f5736791c1561f4e7d74a944d10e7c16f"
+    },
+    "additional_saved_summaries.json": {
+      "sha256": "27bf4f0aa2d292c034e2ad9ea02261ae2de6378fd04f7d48c08d61a1077eb25d"
+    }
+  }
+}

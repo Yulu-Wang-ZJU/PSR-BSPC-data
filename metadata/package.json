@@ -1,0 +1,20 @@
+{
+  "package": "PSR core implementation and experimental materials",
+  "release_date": "2026-11-27",
+  "data_version": "complete_dataset_20261123_v2",
+  "contents": [
+    "core implementation",
+    "synthetic API examples",
+    "record scores",
+    "protocol memberships",
+    "selected configurations"
+  ],
+  "source_values": "CSV and JSON experiment files copied without numerical changes",
+  "exclusions": [
+    "raw recordings",
+    "trained checkpoints",
+    "forecast arrays",
+    "fitted states for final paired experiment"
+  ],
+  "validation_identifiers": "Package-local validation IDs have no supplied original-record mapping."
+}

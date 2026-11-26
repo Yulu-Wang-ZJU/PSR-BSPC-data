@@ -1,0 +1,146 @@
+[
+  {
+    "evaluation_id": "TA_9.csv",
+    "group": "TA_9.csv",
+    "fold": 4,
+    "support_ids": [
+      "TC_24.csv",
+      "TB_4.csv",
+      "TC_21.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_4/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TC_22.csv",
+    "group": "TC_22.csv",
+    "fold": 2,
+    "support_ids": [
+      "TC_9.csv",
+      "TB_8.csv",
+      "TA_6.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_2/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TC_9.csv",
+    "group": "TC_9.csv",
+    "fold": 2,
+    "support_ids": [
+      "TC_22.csv",
+      "TB_8.csv",
+      "TA_6.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_2/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TC_24.csv",
+    "group": "TC_24.csv",
+    "fold": 4,
+    "support_ids": [
+      "TA_9.csv",
+      "TB_4.csv",
+      "TC_21.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_4/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TC_12.csv",
+    "group": "TC_12.csv",
+    "fold": 3,
+    "support_ids": [
+      "TA_1.csv",
+      "TC_8.csv",
+      "TB_3.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_3/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TB_4.csv",
+    "group": "TB_4.csv",
+    "fold": 4,
+    "support_ids": [
+      "TA_9.csv",
+      "TC_24.csv",
+      "TC_21.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_4/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TA_1.csv",
+    "group": "TA_1.csv",
+    "fold": 3,
+    "support_ids": [
+      "TC_12.csv",
+      "TC_8.csv",
+      "TB_3.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_3/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TB_8.csv",
+    "group": "TB_8.csv",
+    "fold": 2,
+    "support_ids": [
+      "TC_22.csv",
+      "TC_9.csv",
+      "TA_6.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_2/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TC_8.csv",
+    "group": "TC_8.csv",
+    "fold": 3,
+    "support_ids": [
+      "TC_12.csv",
+      "TA_1.csv",
+      "TB_3.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_3/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TB_3.csv",
+    "group": "TB_3.csv",
+    "fold": 3,
+    "support_ids": [
+      "TC_12.csv",
+      "TA_1.csv",
+      "TC_8.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_3/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TC_21.csv",
+    "group": "TC_21.csv",
+    "fold": 4,
+    "support_ids": [
+      "TA_9.csv",
+      "TC_24.csv",
+      "TB_4.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_4/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  },
+  {
+    "evaluation_id": "TA_6.csv",
+    "group": "TA_6.csv",
+    "fold": 2,
+    "support_ids": [
+      "TC_22.csv",
+      "TC_9.csv",
+      "TB_8.csv"
+    ],
+    "frozen_predictor": "PSR with affine coefficient output head",
+    "checkpoint_path_relative_to_main_root": "ablations/teg/fold_2/PSR_mlp_head/lr_1/attempt_000/model.npz"
+  }
+]

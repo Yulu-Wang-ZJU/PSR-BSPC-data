@@ -1,0 +1,43 @@
+{
+  "datasets": {
+    "teg": {
+      "records": 12,
+      "NMSE": {
+        "without_DAM": 0.01047594023883608,
+        "with_DAM": 0.008486515835256976,
+        "reduction_pct": 18.990413826569686
+      },
+      "NMAE": {
+        "without_DAM": 0.06389036491275428,
+        "with_DAM": 0.05855434348749394,
+        "reduction_pct": 8.351840582765435
+      }
+    },
+    "bidmc": {
+      "records": 12,
+      "NMSE": {
+        "without_DAM": 0.10839428195013173,
+        "with_DAM": 0.10195761455330364,
+        "reduction_pct": 5.938198289637975
+      },
+      "NMAE": {
+        "without_DAM": 0.19111798269701183,
+        "with_DAM": 0.1853499532493368,
+        "reduction_pct": 3.0180464267558382
+      }
+    },
+    "vitaldb": {
+      "records": 64,
+      "NMSE": {
+        "without_DAM": 0.40654932283594347,
+        "with_DAM": 0.3668216347115312,
+        "reduction_pct": 9.771923329569477
+      },
+      "NMAE": {
+        "without_DAM": 0.35956796643443156,
+        "with_DAM": 0.3415507811552532,
+        "reduction_pct": 5.010787100375314
+      }
+    }
+  }
+}
