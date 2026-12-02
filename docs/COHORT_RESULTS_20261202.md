@@ -1,33 +1,18 @@
-# PSR cohort evaluation summaries, 2026-12-02
+# Source data for manuscript tables and figures
 
-These aggregate results accompany the December 2, 2026 manuscript revision of **Physiological State Reconstruction: Predicting Clinical Measurement Trajectories**. These files contain the values for the tables and quantitative figures.
+These CSV files contain the manuscript’s plotting and table values for the December 2, 2026 cohort evaluation. Files used by more than one panel or table are listed once.
 
-## Main comparison and historical DAM
-
-| Dataset | Strongest NMSE baseline | PSR NMSE reduction | Historical DAM NMSE reduction |
-|---|---|---:|---:|
-| Coagulation | FreTS | 29.87% | 12.77% |
-| BIDMC | TimeKAN | 26.77% | 4.63% |
-| VitalDB | TimeKAN | 30.97% | 9.89% |
-
-The main PSR and output head comparisons use 128 runs with 16 cohorts per dataset and run. All 48 baseline comparisons and 12 output head comparisons have positive lower bounds for their individual 95% paired bootstrap intervals in all 128 runs. The separate historical DAM evaluation uses 48 cohorts per dataset and run. All six paired bootstrap lower bounds are positive in 128 of 128 runs, and all six bootstrap and paired t-interval lower bounds are positive together in 126 of 128 runs.
-
-## Files
-
-| Manuscript item | Aggregate CSV | Interpretation |
+| Manuscript item | CSV | Contents |
 |---|---|---|
-| Table 2 | [main_benchmark.csv](../results/cohort_evaluation_20261202/main_benchmark.csv) | Means for the eight reference baselines and the selected PSR head. |
-| Figure 2 and Section 5.2 | [strongest_baseline.csv](../results/cohort_evaluation_20261202/strongest_baseline.csv) | Strongest NMSE baseline for each dataset. Figure 2 shows the paired NMSE means and interval spans. The NMAE reduction uses the same baseline. |
-| Figure 4 and Table C.2 | [historical_dam.csv](../results/cohort_evaluation_20261202/historical_dam.csv) | Mean errors with and without DAM. Higher-error percentages are aggregate proportions of scored records. |
-| Table 4 | [cpu_timing_and_parameters.csv](../results/cohort_evaluation_20261202/cpu_timing_and_parameters.csv) | CPU seconds and parameter counts. Times are medians over the run-level timing summaries. |
-| Table C.1 | [complete_paired_baseline_comparisons.csv](../results/cohort_evaluation_20261202/complete_paired_baseline_comparisons.csv) | All 48 combinations of dataset, baseline and metric. |
-| Sections 5.2 and 5.4 | [run_criteria.csv](../results/cohort_evaluation_20261202/run_criteria.csv) | Counts of runs satisfying each criterion. |
-| Table 3 | [component_ablations.csv](../results/cohort_evaluation_20261202/figures/component_ablations.csv) | Mean NMSE and NMAE for full PSR and nine E2 variants. |
-| Figure 3 | [head_adaptation.csv](../results/cohort_evaluation_20261202/figures/head_adaptation.csv) | Mean errors for the original, updated, and selected heads. |
-| Figure 5 | [observed_proportions.csv](../results/cohort_evaluation_20261202/figures/observed_proportions.csv) | Mean errors at each observed length. |
-| Figure 6 | [missing_noise.csv](../results/cohort_evaluation_20261202/figures/missing_noise.csv) | Divide each error by its unperturbed mean in the same dataset and metric. |
-| Figure 7 | [head_budget_sensitivity.csv](../results/cohort_evaluation_20261202/figures/head_budget_sensitivity.csv) | Divide each error by its mean at five updates and a learning rate of 0.001. |
+| Table 2 | [main_benchmark.csv](../results/cohort_evaluation_20261202/main_benchmark.csv) | Mean NMSE and NMAE for each method and dataset. |
+| Table 3 | [component_ablations.csv](../results/cohort_evaluation_20261202/figures/component_ablations.csv) | Mean NMSE and NMAE for full PSR and each E2 ablation. |
+| Table 4 | [cpu_timing_and_parameters.csv](../results/cohort_evaluation_20261202/cpu_timing_and_parameters.csv) | Parameter counts and median CPU timings. |
+| Table C.1 | [complete_paired_baseline_comparisons.csv](../results/cohort_evaluation_20261202/complete_paired_baseline_comparisons.csv) | Paired mean differences and 95% interval endpoints. |
+| Figure 2 | [strongest_baseline.csv](../results/cohort_evaluation_20261202/strongest_baseline.csv) | Paired estimates, interval endpoints and error reductions for the strongest NMSE baselines. |
+| Figure 3 | [head_adaptation.csv](../results/cohort_evaluation_20261202/figures/head_adaptation.csv) | Mean errors for the original, always-updated and selected heads. |
+| Figure 4 and Table C.2 | [historical_dam.csv](../results/cohort_evaluation_20261202/historical_dam.csv) | DAM means, reductions and shares of records with higher error. |
+| Figure 5 | [observed_proportions.csv](../results/cohort_evaluation_20261202/figures/observed_proportions.csv) | Mean errors by number of observed samples. |
+| Figure 6 | [missing_noise.csv](../results/cohort_evaluation_20261202/figures/missing_noise.csv) | Mean errors by perturbation level. The plot divides each mean by the corresponding unperturbed mean. |
+| Figure 7 | [head_budget_sensitivity.csv](../results/cohort_evaluation_20261202/figures/head_budget_sensitivity.csv) | Mean errors by update budget and learning rate. The plot uses the five-update, 0.001 setting as its denominator. |
 
-A positive paired difference favors PSR. Interval spans in Figure 2 and Table C.1 give the smallest lower bound and largest upper bound of the run-wise paired 95% intervals. The manuscript computes the relative reductions from unrounded errors.
-
-This update contains table- and figure-level summaries. The existing [reference benchmark and implementation materials](../README.md#data-and-experimental-materials) retain their original scope. Physiological recordings are available through the [original data providers](DATA_SOURCES.md).
+Figure 1 is a framework schematic. The descriptive tables identify datasets (Table 1), protocol and model settings (Tables A.1–B.2), and the relationship to the earlier conference paper (Table C.3). Their content is given in the manuscript.
