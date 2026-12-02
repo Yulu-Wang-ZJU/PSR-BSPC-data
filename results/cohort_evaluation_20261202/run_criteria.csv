@@ -1,6 +1,6 @@
 analysis,cohorts_per_dataset_per_run,comparisons_per_run,runs_passing,total_runs,criterion
-Main benchmark,16,48,128,128,All paired bootstrap lower bounds were positive and all Holm-adjusted baseline tests passed.
+Main benchmark,16,48,128,128,All paired bootstrap lower bounds were positive.
 Output head selection,16,12,128,128,All paired bootstrap lower bounds were positive.
-Main benchmark and output head selection,16,60,128,128,Both main benchmark and output head selection criteria passed in the same run.
+Main benchmark and output head selection,16,60,128,128,All baseline and output head paired bootstrap lower bounds were positive in the same run.
 Historical DAM,48,6,128,128,All paired cohort-bootstrap lower bounds were positive.
 Historical DAM,48,6,126,128,All paired cohort-bootstrap and paired t-interval lower bounds were positive.

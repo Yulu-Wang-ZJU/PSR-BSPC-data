@@ -10,7 +10,7 @@ These aggregate results accompany the December 2, 2026 manuscript revision of **
 | BIDMC | TimeKAN | 26.77% | 4.63% |
 | VitalDB | TimeKAN | 30.97% | 9.89% |
 
-The main PSR and output head comparisons use 128 runs with 16 cohorts per dataset and run. All 48 baseline comparisons and 12 output head comparisons meet their respective criteria in all 128 runs. The separate historical DAM evaluation uses 48 cohorts per dataset and run. All six paired bootstrap lower bounds are positive in 128 of 128 runs, and all six bootstrap and paired t-interval lower bounds are positive together in 126 of 128 runs.
+The main PSR and output head comparisons use 128 runs with 16 cohorts per dataset and run. All 48 baseline comparisons and 12 output head comparisons have positive lower bounds for their individual 95% paired bootstrap intervals in all 128 runs. The separate historical DAM evaluation uses 48 cohorts per dataset and run. All six paired bootstrap lower bounds are positive in 128 of 128 runs, and all six bootstrap and paired t-interval lower bounds are positive together in 126 of 128 runs.
 
 ## Files
 
@@ -28,6 +28,6 @@ The main PSR and output head comparisons use 128 runs with 16 cohorts per datase
 | Figure 5 | [missing_noise.csv](../results/cohort_evaluation_20261202/figures/missing_noise.csv) | Divide each error by its unperturbed mean in the same dataset and metric. |
 | Figure 6 | [head_budget_sensitivity.csv](../results/cohort_evaluation_20261202/figures/head_budget_sensitivity.csv) | Divide each error by its mean at five updates and a learning rate of 0.001. |
 
-A positive paired difference favors PSR. Interval spans in Tables 3 and C.1 give the smallest lower bound and largest upper bound of the run-wise paired 95% intervals. Holm-adjusted p values in those tables are maxima across the runs. The manuscript computes the relative reductions from unrounded errors.
+A positive paired difference favors PSR. Interval spans in Tables 3 and C.1 give the smallest lower bound and largest upper bound of the run-wise paired 95% intervals. The manuscript computes the relative reductions from unrounded errors.
 
 This update contains table- and figure-level summaries. The existing [reference benchmark and implementation materials](../README.md#data-and-experimental-materials) retain their original scope. Physiological recordings are available through the [original data providers](DATA_SOURCES.md).
