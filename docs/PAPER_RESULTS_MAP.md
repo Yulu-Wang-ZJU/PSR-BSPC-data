@@ -1,6 +1,8 @@
 # Manuscript figures and tables
 
-Mapping to the manuscript version prepared on 2026-11-27. Paths below are relative to this repository.
+For the December 2, 2026 revision, see the [cohort evaluation summaries](COHORT_RESULTS_20261202.md).
+
+The table below maps the archived manuscript version prepared on 2026-11-27. Paths below are relative to this repository.
 
 | Item | Supporting files |
 |---|---|

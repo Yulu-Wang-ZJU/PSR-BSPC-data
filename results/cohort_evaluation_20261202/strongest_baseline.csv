@@ -1,0 +1,4 @@
+dataset,baseline,mean_nmse_difference,minimum_ci95_lower,maximum_ci95_upper,maximum_holm_p,nmse_reduction_percent,nmae_reduction_percent
+Coagulation,FreTS,0.02470,0.02234,0.02717,0.00350,29.87,36.06
+BIDMC,TimeKAN,0.03757,0.03243,0.04353,0.00350,26.77,18.66
+VitalDB,TimeKAN,0.17387,0.15319,0.19498,0.00350,30.97,14.88

@@ -1,0 +1,7 @@
+dataset,metric,records_per_cohort,mean_without_dam,mean_with_dam,reduction_percent,higher_error_percent
+Coagulation,NMSE,12,0.016144,0.014082,12.77,37.99
+Coagulation,NMAE,12,0.069568,0.064461,7.34,37.42
+BIDMC,NMSE,12,0.124117,0.118367,4.63,37.96
+BIDMC,NMAE,12,0.235500,0.228934,2.79,37.99
+VitalDB,NMSE,64,0.504646,0.454718,9.89,23.07
+VitalDB,NMAE,64,0.460181,0.432734,5.96,23.13
