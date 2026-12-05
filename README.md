@@ -1,6 +1,6 @@
 # Physiological State Reconstruction (PSR)
 
-Core implementation for *Physiological State Reconstruction: Predicting Clinical Measurement Trajectories*. The [manuscript source-data index](docs/COHORT_RESULTS_20261202.md) links each quantitative table and figure to its CSV.
+Core implementation for *Physiological State Reconstruction: Predicting Clinical Measurement Trajectories*. The [manuscript source-data index](docs/SOURCE_DATA.md) links the current submission's tables, figures, and comparisons to their CSVs.
 
 ## Install
 

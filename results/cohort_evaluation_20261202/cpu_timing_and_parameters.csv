@@ -1,4 +1,0 @@
-dataset,trainable_parameters,without_adaptation_seconds,with_adaptation_seconds,training_step_seconds
-Coagulation,159048,0.1064,0.1983,0.0305
-BIDMC,185952,0.1062,0.1443,0.0326
-VitalDB,185952,0.1129,0.2159,0.0320
